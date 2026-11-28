@@ -1,0 +1,570 @@
+# MASTER PROMPT: Build a Premium Gen-Z AI Engineer & Software Developer Portfolio
+
+Act as a senior frontend engineer, creative UI/UX designer, software architect, and web performance specialist.
+
+Build a complete, production-ready personal portfolio website for **Adarsh Kumar**, a Software Developer and AI Engineer.
+
+Do not create a basic template portfolio. Create a distinctive, futuristic, visually impressive, and technically excellent portfolio that feels like a premium personal technology brand.
+
+The website must be creative, modern, responsive, accessible, SEO-friendly, and extremely lightweight.
+
+## 1. Personal Information
+
+Use the following information throughout the website:
+
+- Name: Adarsh Kumar
+- Professional identity: Software Developer | AI Engineer
+- Education: B.Tech completed; currently pursuing M.Tech
+- Technical domains:
+  - Python Development
+  - Machine Learning
+  - Generative AI
+  - Cybersecurity
+  - Cloud Computing
+  - Software Engineering
+- Experience: Multiple internships (details will be added later)
+- Current status: Actively pursuing job opportunities
+
+Do not invent companies, internship names, job titles, project achievements, certifications, statistics, or contact details.
+
+Use clearly marked editable placeholders wherever information is missing.
+
+## 2. Creative Direction & Visual Identity
+
+Create a unique Gen-Z futuristic visual identity.
+
+Design inspiration:
+- Premium developer portfolios
+- Modern AI startup websites
+- Futuristic digital interfaces
+- Editorial typography
+- Cyberpunk-inspired details, but not excessive
+- Minimalist layouts with bold creative elements
+
+Visual theme:
+- Background: Deep charcoal / near-black
+- Primary accent: Electric violet or purple
+- Secondary accent: Neon cyan
+- Text: Clean white and muted grey
+- Subtle gradients, glow effects, and glassmorphism
+- Fine grid patterns and subtle noise textures
+
+Avoid:
+- Generic portfolio templates
+- Excessive glowing borders
+- Too many floating elements
+- Overloaded animations
+- Unnecessary 3D models
+- Large video backgrounds
+- Excessive scrolling effects
+- Fake statistics or fake terminal output
+
+The website should feel futuristic but still professional enough for recruiters, hiring managers, and technical founders.
+
+## 3. Homepage Experience
+
+Create an impressive homepage with the following sections.
+
+### A. Navigation
+
+Build a sticky, minimal navigation bar containing:
+
+- AK logo or monogram
+- Home
+- About
+- Projects
+- Experience
+- Skills
+- Contact
+- Resume button
+
+Requirements:
+- Smooth navigation
+- Active section indicator
+- Responsive mobile menu
+- Keyboard accessible
+- No layout shift
+- Navigation should remain lightweight
+
+### B. Hero Section
+
+Create a visually striking hero section.
+
+Main heading:
+
+"Hey, I'm Adarsh Kumar."
+
+Supporting headline:
+
+"Software Developer & AI Engineer building intelligent digital experiences."
+
+Add a short description about developing software, exploring AI, and solving real-world problems.
+
+Include:
+- View Projects button
+- Contact Me button
+- Download Resume button
+- GitHub link
+- LinkedIn link
+- Availability for opportunities indicator
+
+Create a creative visual element on the right side:
+- Minimal interactive developer interface
+- Abstract AI-inspired visual
+- Code-inspired animated panel
+- Subtle orbiting technology labels
+
+The hero must load quickly and should not depend on a heavy 3D library.
+
+### C. About Me
+
+Create a compelling personal introduction.
+
+Include:
+- Professional journey
+- B.Tech completed and M.Tech currently pursuing
+- Interest in AI, software development, and emerging technologies
+- Problem-solving mindset
+- Learning and building philosophy
+
+Use an editable content file so I can update the description later.
+
+### D. Technical Domains
+
+Create visually appealing cards for:
+
+- Python Development
+- Machine Learning
+- Generative AI
+- Cybersecurity
+- Cloud Computing
+- Software Engineering
+
+Each card should include:
+- Domain name
+- Short editable description
+- Relevant technology icons
+- Subtle hover interaction
+
+Do not display fake proficiency percentages or skill bars.
+
+### E. Featured Projects
+
+Create a premium project showcase.
+
+Each project card should support:
+- Project title
+- Description
+- Project image or thumbnail
+- Technology stack
+- GitHub repository link
+- Live demo link
+- Project category
+- Featured status
+
+Add category filters:
+- All
+- AI / ML
+- Generative AI
+- Web Development
+- Cybersecurity
+- Cloud
+
+Use real project data from a central configuration file.
+
+Create an individual project details page with:
+- Project overview
+- Problem statement
+- Solution
+- Technologies used
+- Key features
+- Architecture diagram or image
+- GitHub and live demo links
+
+Use placeholder projects initially. Never invent project achievements.
+
+### F. Experience & Internships
+
+Create a modern vertical timeline.
+
+Each experience item should support:
+- Company name
+- Role
+- Internship or employment type
+- Start and end date
+- Responsibilities
+- Technologies used
+- Achievements
+
+Use editable placeholder data for my internships.
+
+### G. Education
+
+Display:
+- B.Tech — Completed
+- M.Tech — Currently pursuing
+
+Include institution name, specialization, and dates as editable fields.
+
+### H. Certifications & Achievements
+
+Create a clean certification gallery.
+
+Each item should support:
+- Certificate name
+- Issuing organization
+- Issue date
+- Certificate image or PDF
+- Verification URL
+
+Use placeholder content until I provide my certificates.
+
+### I. Contact Section
+
+Create an attractive contact section with:
+
+- Email contact
+- LinkedIn
+- GitHub
+- Contact form
+- Short invitation to collaborate
+
+The contact form should include:
+- Name
+- Email
+- Subject
+- Message
+
+Implement proper validation, loading states, success states, and error handling.
+
+Do not expose API keys or email service credentials in frontend code.
+
+If no backend or email service is configured, show a clearly documented setup requirement rather than pretending the form works.
+
+### J. Footer
+
+Include:
+- Adarsh Kumar
+- Social links
+- Copyright year generated dynamically
+- Back to top button
+- Minimal design
+
+## 4. Additional Creative Features
+
+Implement the following only if they remain lightweight:
+
+1. Custom cursor effect on desktop, disabled on touch devices.
+2. Smooth section reveal animations.
+3. Project card hover interactions.
+4. Subtle animated background grid.
+5. Small interactive AI-inspired interface in the hero.
+6. Optional command palette for navigation.
+7. Light/dark theme toggle if it can be implemented without unnecessary complexity.
+
+All animations must respect the user's reduced-motion preference.
+
+Do not use features that make the website lag or consume excessive CPU.
+
+## 5. Technology Stack
+
+Use the following stack:
+
+- Next.js with App Router
+- TypeScript
+- React
+- Tailwind CSS
+- Lucide React for icons
+- Framer Motion only where necessary
+
+Use the latest stable versions compatible with the Replit environment.
+
+Prefer Server Components by default.
+
+Use Client Components only for genuinely interactive sections.
+
+Do not add unnecessary libraries.
+
+Avoid:
+- Three.js unless absolutely necessary
+- Heavy animation libraries
+- Multiple icon libraries
+- Unnecessary state management libraries
+- Large UI component libraries
+- Excessive dependencies
+
+## 6. Performance Requirements
+
+Performance is a top priority.
+
+The website must:
+- Load quickly on mobile networks
+- Avoid unnecessary JavaScript
+- Avoid unnecessary re-renders
+- Avoid memory leaks
+- Avoid layout shifts
+- Avoid blocking the main thread
+- Use optimized images
+- Lazy-load below-the-fold images
+- Use dynamic imports for heavy components
+- Use efficient CSS animations
+- Avoid large background videos
+- Avoid excessive DOM elements
+
+Use:
+- Next.js Image optimization
+- Proper image dimensions
+- Modern image formats where possible
+- Font optimization
+- CSS transforms and opacity for animations
+- Debouncing where necessary
+- Pagination or limited rendering for large project lists
+
+Target excellent Lighthouse scores:
+- Performance: 90+
+- Accessibility: 95+
+- Best Practices: 95+
+- SEO: 95+
+
+These are targets, not fabricated results. Test the website and report actual scores only when measured.
+
+## 7. Responsive Design
+
+Support:
+- Mobile phones
+- Tablets
+- Laptops
+- Large desktop screens
+
+Use a mobile-first approach.
+
+Ensure:
+- No horizontal overflow
+- Responsive typography
+- Proper spacing
+- Touch-friendly buttons
+- Responsive project grids
+- Mobile-friendly navigation
+- Consistent visual hierarchy
+
+The website must look excellent at 360px, 768px, 1024px, and 1440px widths.
+
+## 8. Required Website Pages
+
+Create the following routes:
+
+- `/` — Home
+- `/about` — About me
+- `/projects` — All projects
+- `/projects/[slug]` — Individual project details
+- `/experience` — Internships and experience
+- `/skills` — Technical skills
+- `/certifications` — Certificates and achievements
+- `/contact` — Contact page
+- `/privacy` — Privacy policy
+
+Create a custom 404 page.
+
+Use a shared layout and reusable components across all pages.
+
+## 9. Centralized Content Management
+
+I must be able to update my portfolio without editing complex React components.
+
+Create centralized content files for:
+
+- Personal information
+- About description
+- Skills
+- Projects
+- Experience
+- Education
+- Certifications
+- Social links
+- Resume path
+
+Use TypeScript types or interfaces for all content.
+
+Make it easy to add new projects, internships, certificates, and skills by editing data files.
+
+Do not hardcode portfolio content inside UI components.
+
+## 10. Required Folder Architecture
+
+Use a clean and scalable structure similar to:
+
+portfolio/
+├── public/
+│   ├── images/
+│   │   ├── profile/
+│   │   ├── projects/
+│   │   └── certificates/
+│   ├── icons/
+│   ├── resume/
+│   │   └── resume.pdf
+│   └── favicon.ico
+│
+├── src/
+│   ├── app/
+│   │   ├── layout.tsx
+│   │   ├── page.tsx
+│   │   ├── globals.css
+│   │   ├── not-found.tsx
+│   │   ├── loading.tsx
+│   │   ├── error.tsx
+│   │   ├── about/
+│   │   │   └── page.tsx
+│   │   ├── projects/
+│   │   │   ├── page.tsx
+│   │   │   └── [slug]/
+│   │   │       └── page.tsx
+│   │   ├── experience/
+│   │   │   └── page.tsx
+│   │   ├── skills/
+│   │   │   └── page.tsx
+│   │   ├── certifications/
+│   │   │   └── page.tsx
+│   │   ├── contact/
+│   │   │   └── page.tsx
+│   │   └── privacy/
+│   │       └── page.tsx
+│   │
+│   ├── components/
+│   │   ├── layout/
+│   │   │   ├── Navbar.tsx
+│   │   │   ├── Footer.tsx
+│   │   │   └── MobileMenu.tsx
+│   │   ├── sections/
+│   │   │   ├── Hero.tsx
+│   │   │   ├── AboutSection.tsx
+│   │   │   ├── SkillsSection.tsx
+│   │   │   ├── ProjectsSection.tsx
+│   │   │   ├── ExperienceSection.tsx
+│   │   │   ├── EducationSection.tsx
+│   │   │   ├── CertificationsSection.tsx
+│   │   │   └── ContactSection.tsx
+│   │   ├── projects/
+│   │   │   ├── ProjectCard.tsx
+│   │   │   ├── ProjectGrid.tsx
+│   │   │   └── ProjectFilter.tsx
+│   │   ├── ui/
+│   │   │   ├── Button.tsx
+│   │   │   ├── Container.tsx
+│   │   │   ├── SectionHeading.tsx
+│   │   │   ├── Badge.tsx
+│   │   │   └── MotionWrapper.tsx
+│   │   └── effects/
+│   │       ├── BackgroundGrid.tsx
+│   │       └── CustomCursor.tsx
+│   │
+│   ├── data/
+│   │   ├── personal.ts
+│   │   ├── projects.ts
+│   │   ├── skills.ts
+│   │   ├── experience.ts
+│   │   ├── education.ts
+│   │   ├── certifications.ts
+│   │   └── navigation.ts
+│   │
+│   ├── lib/
+│   │   ├── utils.ts
+│   │   ├── metadata.ts
+│   │   └── validation.ts
+│   │
+│   ├── types/
+│   │   ├── project.ts
+│   │   ├── experience.ts
+│   │   └── portfolio.ts
+│   │
+│   └── hooks/
+│       ├── useReducedMotion.ts
+│       └── useActiveSection.ts
+│
+├── .env.example
+├── .gitignore
+├── next.config.ts
+├── package.json
+├── tsconfig.json
+├── eslint.config.mjs
+├── postcss.config.mjs
+├── README.md
+└── LICENSE
+
+You may adjust filenames to match the installed Next.js version, but preserve the architecture and separation of concerns.
+
+Do not create empty files just to match the tree. Every created file must serve a real purpose.
+
+## 11. SEO & Accessibility
+
+Implement:
+- Page-specific metadata
+- Open Graph metadata
+- Twitter/X card metadata
+- Sitemap
+- Robots.txt
+- Semantic HTML
+- Proper heading hierarchy
+- Accessible forms
+- Keyboard navigation
+- Visible focus states
+- Alt text for meaningful images
+- Proper contrast
+- Reduced-motion support
+
+Add structured data for a Person and professional portfolio only using accurate information.
+
+## 12. Security & Code Quality
+
+Follow secure development practices.
+
+- Never expose secret keys in client components.
+- Validate and sanitize form inputs.
+- Use environment variables for server-side secrets.
+- Do not store sensitive personal information unnecessarily.
+- Avoid unsafe HTML rendering.
+- Use TypeScript strictly.
+- Write clean, reusable, maintainable code.
+- Keep components small and focused.
+- Add meaningful comments only where necessary.
+
+## 13. Development & Deployment
+
+Create:
+- A complete README
+- Installation instructions
+- Development commands
+- Build commands
+- Deployment instructions for Replit
+- Instructions for updating portfolio content
+- Instructions for adding projects and certificates
+- Environment variable documentation
+- Troubleshooting instructions
+
+Ensure the website can be run using the standard development command and built successfully.
+
+## 14. Final Execution Instructions
+
+Do not stop after generating a design or a homepage mockup.
+
+Build the complete working website with all required routes and components.
+
+Before finishing:
+
+1. Install the required dependencies.
+2. Run the development server.
+3. Check every route.
+4. Fix TypeScript errors.
+5. Fix build errors.
+6. Fix broken links.
+7. Test mobile responsiveness.
+8. Test navigation and project filters.
+9. Test form validation.
+10. Check for console errors.
+11. Verify that missing personal details are represented by editable placeholders.
+12. Optimize any slow or unnecessarily heavy components.
+
+Do not claim that something is working unless it has been tested.
+
+The final result should be a premium, futuristic, Gen-Z portfolio for Adarsh Kumar that is creative, fast, professional, easy to maintain, and ready for real-world deployment.
+
+Start by planning the architecture and design system, then implement the complete website.
