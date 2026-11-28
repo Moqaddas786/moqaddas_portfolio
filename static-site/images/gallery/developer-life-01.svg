@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 540" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="800" y2="540" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#07080d" />
+      <stop offset="100%" stop-color="#121728" />
+    </linearGradient>
+    <linearGradient id="strokeGrad" x1="0" y1="0" x2="800" y2="540" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#8b5cf6" />
+      <stop offset="100%" stop-color="#22d3ee" />
+    </linearGradient>
+  </defs>
+  <rect width="800" height="540" fill="url(#bg)" />
+  <g opacity="0.14" stroke="#94a3b8" stroke-width="1">
+    <path d="M0 108 H800 M0 216 H800 M0 324 H800 M0 432 H800" />
+    <path d="M160 0 V540 M320 0 V540 M480 0 V540 M640 0 V540" />
+  </g>
+  <circle cx="640" cy="120" r="150" fill="#8b5cf6" fill-opacity="0.14" />
+  <circle cx="160" cy="430" r="140" fill="#22d3ee" fill-opacity="0.12" />
+  <rect x="48" y="48" width="704" height="444" rx="24" fill="#0d1018" fill-opacity="0.88" stroke="url(#strokeGrad)" stroke-opacity="0.45" stroke-width="2" />
+  <rect x="84" y="88" width="176" height="30" rx="15" fill="#8b5cf6" fill-opacity="0.18" stroke="#8b5cf6" stroke-opacity="0.55" />
+  <text x="172" y="108" text-anchor="middle" fill="#e2e8f0" font-family="monospace" font-size="12" font-weight="700">DEVELOPER LIFE</text>
+  <rect x="84" y="156" width="632" height="210" rx="16" fill="#07080d" stroke="#334155" stroke-dasharray="8 6" />
+  <circle cx="400" cy="240" r="34" fill="#22d3ee" fill-opacity="0.14" stroke="#22d3ee" stroke-width="1.8" />
+  <path d="M384 250 L396 234 L406 245 L414 236 L422 250 Z" fill="#22d3ee" fill-opacity="0.7" />
+  <text x="400" y="302" text-anchor="middle" fill="#f8fafc" font-family="sans-serif" font-size="22" font-weight="700">Workspace & Coding Sessions</text>
+  <text x="400" y="332" text-anchor="middle" fill="#94a3b8" font-family="monospace" font-size="13">Upload developer-life-01.webp to public/images/gallery/</text>
+  <text x="84" y="440" fill="#7f89a3" font-family="monospace" font-size="13">BEYOND THE CODE · EDITABLE GALLERY SLOT</text>
+</svg>
