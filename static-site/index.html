@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Moqaddas Akmal — Computer Science &amp; Engineering | Software Development</title>
+  <meta
+    name="description"
+    content="Portfolio of Moqaddas Akmal — B.Tech Computer Science and Engineering graduate (2026) from Galgotias University skilled in C, Python, and programming fundamentals."
+  />
+  <link rel="icon" href="./favicon.ico" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body id="top">
+  <div class="bg-effects" aria-hidden="true">
+    <div class="bg-grid"></div>
+    <div class="bg-glow-violet"></div>
+    <div class="bg-glow-cyan"></div>
+    <div class="bg-vignette"></div>
+  </div>
+  <div id="cursorRing" class="cursor-ring" aria-hidden="true"></div>
+
+  <!-- Navigation -->
+  <header class="navbar">
+    <div class="container navbar-inner">
+      <a href="#home" class="brand" aria-label="Moqaddas Akmal Home">
+        <span class="monogram">MA</span>
+        <span>Moqaddas Akmal</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="#home" class="nav-link active" data-section="home">Home</a>
+        <a href="#about" class="nav-link" data-section="about">About</a>
+        <a href="#skills" class="nav-link" data-section="skills">Skills</a>
+        <a href="#projects" class="nav-link" data-section="projects">Projects</a>
+        <a href="#experience" class="nav-link" data-section="experience">Experience</a>
+        <a href="#contact" class="nav-link" data-section="contact">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button id="cmdBtn" type="button" class="icon-btn" title="Quick Navigation (Ctrl+K)" aria-label="Open quick navigation">Ctrl K</button>
+        <button id="themeBtn" type="button" class="icon-btn" aria-label="Toggle light or dark mode">☀</button>
+        <a id="navResumeLink" href="./resume/Moqaddas_Akmal_Resume.pdf" download="Moqaddas_Akmal_Resume.pdf" class="btn btn-secondary btn-sm">Resume</a>
+        <button id="mobileBtn" type="button" class="icon-btn mobile-menu-btn" aria-label="Open menu" aria-expanded="false">☰</button>
+      </div>
+    </div>
+
+    <div id="mobileDrawer" class="glass-panel mobile-drawer" aria-label="Mobile menu">
+      <a href="#home" class="nav-link">Home</a>
+      <a href="#about" class="nav-link">About</a>
+      <a href="#skills" class="nav-link">Skills</a>
+      <a href="#projects" class="nav-link">Projects</a>
+      <a href="#experience" class="nav-link">Experience</a>
+      <a href="#education" class="nav-link">Education</a>
+      <a href="#certifications" class="nav-link">Certifications</a>
+      <a href="#contact" class="nav-link">Contact</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section id="home">
+      <div class="container hero-grid">
+        <div>
+          <div style="display:flex;flex-wrap:wrap;gap:8px;">
+            <span class="badge badge-success"><span class="dot-green"></span><span id="heroStatus"></span></span>
+            <span id="heroEduBadge" class="badge badge-violet"></span>
+          </div>
+
+          <div style="display:flex;align-items:center;gap:16px;margin-top:18px;">
+            <img id="heroAvatar" src="./images/profile/moqaddas-akmal.jpg" alt="Moqaddas Akmal" style="width:74px;height:74px;border-radius:18px;object-fit:cover;object-position:top;border:1px solid rgba(139,92,246,0.45);flex-shrink:0;" />
+            <h1 id="heroHeading" class="hero-title" style="margin-top:0;"></h1>
+          </div>
+          <p id="heroSubheading" class="hero-sub"></p>
+          <p id="heroDescription" class="hero-desc"></p>
+
+          <div class="hero-cta">
+            <a href="#projects" class="btn btn-primary btn-lg">View Projects →</a>
+            <a href="#contact" class="btn btn-secondary btn-lg">Contact Me</a>
+            <a id="heroResumeLink" href="./resume/Moqaddas_Akmal_Resume.pdf" download="Moqaddas_Akmal_Resume.pdf" class="btn btn-outline btn-lg">Download Resume</a>
+          </div>
+
+          <div id="heroSocials" class="hero-socials"></div>
+        </div>
+
+        <div class="hero-visual-wrap">
+          <div class="orbit-ring" aria-hidden="true">
+            <span class="orbit-tag orbit-top">C</span>
+            <span class="orbit-tag orbit-right">Python</span>
+            <span class="orbit-tag orbit-bottom">AI / ML</span>
+            <span class="orbit-tag orbit-left">Cloud</span>
+          </div>
+
+          <div class="glass-panel blueprint-card">
+            <div style="display:flex;align-items:center;justify-content:space-between;gap:8px;">
+              <div>
+                <p class="mono" style="font-size:11px;color:var(--text-muted);text-transform:uppercase;">Skill Blueprint</p>
+                <p id="modeTitle" style="font-size:15px;font-weight:700;"></p>
+              </div>
+              <span class="badge badge-cyan">Interactive</span>
+            </div>
+
+            <div id="modeTabs" class="mode-tabs" role="tablist" aria-label="System focus modes"></div>
+
+            <div class="node-box">
+              <svg viewBox="0 0 320 88" style="width:100%;height:74px;" role="img" aria-label="Abstract architecture flow diagram">
+                <defs>
+                  <linearGradient id="akLine" x1="0%" y1="0%" x2="100%" y2="0%">
+                    <stop offset="0%" stop-color="#8b5cf6" />
+                    <stop offset="100%" stop-color="#22d3ee" />
+                  </linearGradient>
+                </defs>
+                <path d="M36 42 C 90 14, 120 14, 160 42 C 200 70, 230 70, 284 42" fill="none" stroke="url(#akLine)" stroke-width="2" />
+                <path d="M36 42 C 90 70, 120 70, 160 42 C 200 14, 230 14, 284 42" fill="none" stroke="url(#akLine)" stroke-opacity="0.35" stroke-dasharray="4 4" stroke-width="1.5" />
+                <circle cx="36" cy="42" r="8" fill="rgba(139,92,246,0.28)" stroke="#8b5cf6" stroke-width="1.5" />
+                <circle cx="160" cy="42" r="10" fill="rgba(34,211,238,0.22)" stroke="#22d3ee" stroke-width="1.8" />
+                <circle cx="284" cy="42" r="8" fill="rgba(139,92,246,0.28)" stroke="#a78bfa" stroke-width="1.5" />
+                <text x="36" y="72" text-anchor="middle" fill="#7f89a3" font-family="monospace" font-size="9">LOGIC</text>
+                <text x="160" y="74" text-anchor="middle" fill="#b4bcd0" font-family="monospace" font-size="9">COMPUTATION</text>
+                <text x="284" y="72" text-anchor="middle" fill="#7f89a3" font-family="monospace" font-size="9">SOFTWARE</text>
+              </svg>
+            </div>
+
+            <ul id="modeArch" style="margin:0;padding-left:18px;font-size:12px;color:var(--text-secondary);display:grid;gap:6px;"></ul>
+            <div id="modeStack" class="chip-list"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="reveal">
+      <div class="container">
+        <div class="section-header">
+          <p class="eyebrow">About Me</p>
+          <h2 id="aboutHeadline" class="section-title"></h2>
+        </div>
+
+        <div class="grid-2">
+          <div class="glass-panel card" style="display:grid;gap:18px;">
+            <div style="display:flex;align-items:center;gap:16px;flex-wrap:wrap;">
+              <img id="aboutPhoto" src="./images/profile/moqaddas-akmal.jpg" alt="Moqaddas Akmal portrait" style="width:96px;height:96px;border-radius:16px;object-fit:cover;object-position:top;border:1px solid rgba(139,92,246,0.45);" />
+              <div>
+                <h3 id="aboutName" style="font-size:20px;"></h3>
+                <p id="aboutRole" style="font-size:13px;color:var(--accent-cyan);font-weight:600;margin-top:4px;"></p>
+                <p id="aboutEdu" style="font-size:12px;color:var(--text-muted);margin-top:2px;"></p>
+              </div>
+            </div>
+            <div id="aboutParagraphs" style="display:grid;gap:12px;font-size:15px;color:var(--text-secondary);"></div>
+          </div>
+          <div class="glass-panel card">
+            <h3 style="font-size:14px;text-transform:uppercase;letter-spacing:0.08em;color:var(--accent-cyan);">Learning &amp; Engineering Approach</h3>
+            <div id="aboutPhilosophy" style="margin-top:16px;display:grid;gap:14px;"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Technical Domains -->
+    <section id="skills" class="reveal">
+      <div class="container">
+        <div class="section-header">
+          <p class="eyebrow">Technical Skills &amp; Interests</p>
+          <h2 class="section-title">Core Foundations &amp; Emerging Tech</h2>
+          <p class="section-desc">Core programming skills in C and Python alongside active areas of interest in Software Development, Machine Learning, Generative AI, Cybersecurity, and Cloud Computing.</p>
+        </div>
+        <div id="skillsGrid" class="grid-3"></div>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects" class="reveal">
+      <div class="container">
+        <div class="section-header">
+          <p class="eyebrow">Projects</p>
+          <h2 class="section-title">Academic &amp; Programming Projects</h2>
+          <p class="section-desc">Filter by category or click any project card to view its problem statement, solution, and GitHub link.</p>
+        </div>
+        <div id="projectFilters" class="filter-bar" role="tablist" aria-label="Project categories"></div>
+        <div id="projectsGrid" class="grid-3"></div>
+      </div>
+    </section>
+
+    <!-- Experience -->
+    <section id="experience" class="reveal">
+      <div class="container">
+        <div class="section-header">
+          <p class="eyebrow">Experience &amp; Readiness</p>
+          <h2 class="section-title">Engineering Foundations &amp; Academic Journey</h2>
+          <p class="section-desc">2026 B.Tech Computer Science &amp; Engineering graduate ready for entry-level software development opportunities.</p>
+        </div>
+        <div id="experienceTimeline" class="timeline"></div>
+      </div>
+    </section>
+
+    <!-- Education -->
+    <section id="education" class="reveal">
+      <div class="container">
+        <div class="section-header">
+          <p class="eyebrow">Education</p>
+          <h2 class="section-title">Academic Qualification</h2>
+          <p class="section-desc">Bachelor of Technology in Computer Science and Engineering from Galgotias University.</p>
+        </div>
+        <div id="educationGrid" class="grid-2" style="grid-template-columns:1fr;"></div>
+      </div>
+    </section>
+
+    <!-- Certifications -->
+    <section id="certifications" class="reveal">
+      <div class="container">
+        <div class="section-header">
+          <p class="eyebrow">Certifications</p>
+          <h2 class="section-title">Verified Learning Credentials</h2>
+          <p class="section-desc">Completed programming and computational thinking certifications from HCL GUVI.</p>
+        </div>
+        <div id="certGrid" class="grid-2"></div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="reveal">
+      <div class="container">
+        <div class="section-header">
+          <p class="eyebrow">Contact</p>
+          <h2 class="section-title">Let's Connect</h2>
+          <p class="section-desc">Open to entry-level software development opportunities. Reach out directly via email, GitHub, or the form below.</p>
+        </div>
+
+        <div class="form-grid">
+          <div id="contactChannels" class="glass-panel card"></div>
+          <form id="contactForm" class="glass-panel card" novalidate style="display:grid;gap:16px;">
+            <div class="grid-2">
+              <div>
+                <label class="field-label" for="cName">Name</label>
+                <input id="cName" class="field-input" type="text" placeholder="Your full name" required />
+                <p id="errName" class="field-error"></p>
+              </div>
+              <div>
+                <label class="field-label" for="cEmail">Email</label>
+                <input id="cEmail" class="field-input" type="email" placeholder="you@domain.com" required />
+                <p id="errEmail" class="field-error"></p>
+              </div>
+            </div>
+            <div>
+              <label class="field-label" for="cSubject">Subject</label>
+              <input id="cSubject" class="field-input" type="text" placeholder="Role inquiry, collaboration, or project discussion" required />
+              <p id="errSubject" class="field-error"></p>
+            </div>
+            <div>
+              <label class="field-label" for="cMessage">Message</label>
+              <textarea id="cMessage" class="field-input" rows="5" placeholder="Tell me about the role, team, or problem..." required></textarea>
+              <p id="errMessage" class="field-error"></p>
+            </div>
+            <div id="formFeedback"></div>
+            <div style="display:flex;justify-content:flex-end;">
+              <button type="submit" class="btn btn-primary">Send Message</button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container" style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px;font-size:13px;color:var(--text-secondary);">
+      <div>
+        <strong style="color:var(--text-primary);">Moqaddas Akmal</strong> · Computer Science &amp; Engineering | Software Development
+      </div>
+      <div>
+        © <span id="yearNow"></span> Moqaddas Akmal · <a href="#top" style="color:var(--accent-cyan);">Back to top ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Project Details Modal -->
+  <div id="projectModal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="glass-panel modal-box">
+      <div style="display:flex;justify-content:space-between;align-items:flex-start;gap:16px;">
+        <div>
+          <span id="modalCategory" class="badge badge-cyan"></span>
+          <h2 id="modalTitle" style="margin-top:10px;font-size:24px;"></h2>
+        </div>
+        <button id="closeModalBtn" type="button" class="icon-btn" aria-label="Close project details">✕</button>
+      </div>
+      <p id="modalOverview" style="margin-top:12px;color:var(--text-secondary);font-size:14px;"></p>
+      <div style="margin-top:16px;border-radius:12px;overflow:hidden;border:1px solid var(--border-subtle);">
+        <img id="modalArchImg" src="" alt="Project architecture diagram" style="width:100%;display:block;" />
+      </div>
+      <div class="grid-2" style="margin-top:18px;">
+        <div class="glass-panel" style="padding:16px;">
+          <h3 style="font-size:15px;">Problem Statement</h3>
+          <p id="modalProblem" style="margin-top:8px;font-size:13px;color:var(--text-secondary);"></p>
+        </div>
+        <div class="glass-panel" style="padding:16px;">
+          <h3 style="font-size:15px;">Solution</h3>
+          <p id="modalSolution" style="margin-top:8px;font-size:13px;color:var(--text-secondary);"></p>
+        </div>
+      </div>
+      <div style="margin-top:16px;">
+        <h3 style="font-size:14px;">Key Features</h3>
+        <ul id="modalFeatures" style="margin-top:8px;padding-left:18px;font-size:13px;color:var(--text-secondary);"></ul>
+      </div>
+      <div id="modalActions" style="margin-top:18px;display:flex;gap:10px;flex-wrap:wrap;"></div>
+    </div>
+  </div>
+
+  <!-- Command Palette Modal -->
+  <div id="cmdModal" class="modal-backdrop" role="dialog" aria-modal="true" aria-label="Quick navigation">
+    <div class="glass-panel modal-box" style="max-width:480px;padding:16px;">
+      <div style="display:flex;align-items:center;gap:8px;border-bottom:1px solid var(--border-subtle);padding-bottom:10px;">
+        <input id="cmdInput" class="field-input" type="text" placeholder="Jump to section (e.g. projects, skills, contact)..." />
+        <button id="closeCmdBtn" type="button" class="icon-btn" aria-label="Close">✕</button>
+      </div>
+      <div id="cmdList" style="margin-top:10px;display:grid;gap:6px;"></div>
+    </div>
+  </div>
+
+  <script src="./data.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>

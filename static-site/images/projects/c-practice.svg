@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="960" y2="600" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#07080d" />
+      <stop offset="100%" stop-color="#111626" />
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="960" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#22d3ee" />
+      <stop offset="100%" stop-color="#8b5cf6" />
+    </linearGradient>
+  </defs>
+  <rect width="960" height="600" fill="url(#bg)" />
+  <g opacity="0.16" stroke="#94a3b8" stroke-width="1">
+    <path d="M0 120 H960 M0 240 H960 M0 360 H960 M0 480 H960" />
+    <path d="M160 0 V600 M320 0 V600 M480 0 V600 M640 0 V600 M800 0 V600" />
+  </g>
+  <circle cx="760" cy="140" r="180" fill="#22d3ee" fill-opacity="0.14" />
+  <circle cx="220" cy="480" r="160" fill="#8b5cf6" fill-opacity="0.12" />
+  <rect x="72" y="72" width="816" height="456" rx="24" fill="#0d1018" fill-opacity="0.86" stroke="url(#accent)" stroke-opacity="0.45" stroke-width="2" />
+  <rect x="112" y="116" width="164" height="28" rx="14" fill="#22d3ee" fill-opacity="0.18" stroke="#22d3ee" stroke-opacity="0.5" />
+  <text x="194" y="135" text-anchor="middle" fill="#e2e8f0" font-family="monospace" font-size="13">CORE LOGIC</text>
+  <text x="112" y="210" fill="#f8fafc" font-family="sans-serif" font-size="38" font-weight="700">C Programming Practice</text>
+  <text x="112" y="252" fill="#94a3b8" font-family="sans-serif" font-size="20">Loops, Functions, Arrays, Strings & Recursion</text>
+  <path d="M112 370 C 260 310, 380 430, 520 360 C 660 290, 740 390, 848 330" stroke="url(#accent)" stroke-width="3.5" fill="none" />
+  <circle cx="112" cy="370" r="8" fill="#22d3ee" />
+  <circle cx="520" cy="360" r="10" fill="#8b5cf6" />
+  <circle cx="848" cy="330" r="8" fill="#22d3ee" />
+  <rect x="112" y="438" width="220" height="44" rx="10" fill="#141926" stroke="#334155" />
+  <rect x="356" y="438" width="220" height="44" rx="10" fill="#141926" stroke="#334155" />
+  <rect x="600" y="438" width="248" height="44" rx="10" fill="#141926" stroke="#334155" />
+  <text x="222" y="465" text-anchor="middle" fill="#cbd5e1" font-family="monospace" font-size="14">USER INPUT</text>
+  <text x="466" y="465" text-anchor="middle" fill="#cbd5e1" font-family="monospace" font-size="14">CORE LOGIC</text>
+  <text x="724" y="465" text-anchor="middle" fill="#cbd5e1" font-family="monospace" font-size="14">CLEAN OUTPUT</text>
+</svg>

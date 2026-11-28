@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" fill="none">
+  <defs>
+    <linearGradient id="cert-grad" x1="0" y1="0" x2="640" y2="360" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0b0e17" />
+      <stop offset="100%" stop-color="#14192a" />
+    </linearGradient>
+    <linearGradient id="cert-line" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#8b5cf6" />
+      <stop offset="100%" stop-color="#22d3ee" />
+    </linearGradient>
+  </defs>
+  <rect width="640" height="360" fill="url(#cert-grad)" />
+  <rect x="32" y="32" width="576" height="296" rx="18" stroke="url(#cert-line)" stroke-opacity="0.55" stroke-width="2" />
+  <text x="64" y="92" fill="#22d3ee" font-family="monospace" font-size="14" font-weight="700">VERIFIED CERTIFICATE — HCL GUVI</text>
+  <text x="64" y="148" fill="#f4f6fb" font-family="sans-serif" font-size="28" font-weight="700">Moqaddas Akmal</text>
+  <text x="64" y="186" fill="#94a3b8" font-family="sans-serif" font-size="16">Programming &amp; Computational Thinking Credential</text>
+  <circle cx="520" cy="216" r="42" stroke="#22d3ee" stroke-opacity="0.65" stroke-width="2" fill="#22d3ee" fill-opacity="0.1" />
+  <path d="M502 216 L515 229 L540 202" stroke="#22d3ee" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
+</svg>
